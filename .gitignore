@@ -15,3 +15,7 @@ keystore/
 !apps/messages/.github/ci/debug.keystore
 keystore.properties
 signing.properties
+
+# Notes et archives locales
+BRAINSTORM-ECOSYSTEME.md
+*.zip

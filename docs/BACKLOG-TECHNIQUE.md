@@ -1,6 +1,6 @@
 # Backlog technique — audit du code (27/11/2026)
 
-Ce document reprend les recommandations de l'audit fonctionnel (et de `BRAINSTORM-ECOSYSTEME.md`)
+Ce document reprend les recommandations de l'audit fonctionnel
 et les **vérifie dans le code**. Pour chacune, il indique les fichiers à modifier ou à créer.
 Les chemins sont relatifs à la racine du dépôt.
 
