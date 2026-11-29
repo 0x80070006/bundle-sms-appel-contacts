@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="SMS · Appel · Contacts">
+  <rect width="1280" height="320" fill="#0B0E14"/>
+  <path d="M0 80H1280M0 160H1280M0 240H1280M320 0V320M640 0V320M960 0V320" stroke="#1B2130" stroke-width="1"/>
+  <g transform="translate(96 96)">
+    <rect width="128" height="128" rx="32" fill="#A3E635"/>
+    <path d="M30 40a12 12 0 0 1 12-12h44a12 12 0 0 1 12 12v32a12 12 0 0 1-12 12H58l-18 14v-14h0a10 10 0 0 1-10-10z" fill="#0B0E14"/><circle cx="48" cy="56" r="5.5" fill="#A3E635"/><circle cx="64" cy="56" r="5.5" fill="#A3E635"/><circle cx="80" cy="56" r="5.5" fill="#A3E635"/>
+  </g>
+  <text x="272" y="168" fill="#E6E9EF" font-family="Space Grotesk, Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700">SMS · Appel · Contacts</text>
+  <text x="276" y="214" fill="#A0A8B8" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="26">Trois applis Android qui fonctionnent comme une seule</text>
+  <text x="1184" y="280" fill="#5B6478" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="18" text-anchor="end">0x80070006</text>
+</svg>
