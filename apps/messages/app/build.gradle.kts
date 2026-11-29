@@ -77,7 +77,7 @@ android {
         manifestPlaceholders["bundleVersion"] = providers.gradleProperty("bundle.version").orNull ?: bundleProps.getProperty("bundle.version")
         // versionCode only has to keep increasing (test installs started at 20000016);
         // versionName is Twill's own version, shown to users and used as the release tag.
-        versionCode = 20000000 + 38
+        versionCode = 20000000 + 39
         versionName = "1.3.0"
         minSdk = 36
         targetSdk = 37

@@ -41,8 +41,8 @@ import androidx.compose.ui.unit.dp
  * which is its default entry.
  */
 enum class IconColor(val argb: Long) {
-    Black(0xFF000000), Blue(0xFF1A73E8), Green(0xFF188038), Orange(0xFFD2550A), Red(0xFFC5221F),
-    Pink(0xFFC2185B), Purple(0xFF7B1FA2), Indigo(0xFF3949AB), Teal(0xFF00796B), Graphite(0xFF3C4043),
+    Black(0xFF121620), Blue(0xFF3355FF), Green(0xFF0B8A5F), Orange(0xFFC2410C), Red(0xFFB91C1C),
+    Pink(0xFFD6246E), Purple(0xFF7C4DFF), Indigo(0xFF4652C9), Teal(0xFF0E7490), Graphite(0xFF2A3243),
 }
 
 /**

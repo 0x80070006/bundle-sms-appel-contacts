@@ -11,17 +11,17 @@ enum class ThemeMode { System, Light, Dark }
  */
 enum class Palette(val seed: Long?) {
     Wallpaper(null),
-    Ocean(0xFF2F6FDB),
-    Lagoon(0xFF00859B),
-    Forest(0xFF2E7D4F),
-    Olive(0xFF6B7F1F),
-    Amber(0xFFC98400),
-    Sunset(0xFFE0612B),
-    Coral(0xFFE0485A),
-    Rose(0xFFD03E86),
-    Lavender(0xFF7A5BD3),
+    Ocean(0xFF3355FF),
+    Lagoon(0xFF0E7490),
+    Forest(0xFF0B8A5F),
+    Olive(0xFF4D7C0F),
+    Amber(0xFFC47A00),
+    Sunset(0xFFE0442F),
+    Coral(0xFFD23A26),
+    Rose(0xFFD6246E),
+    Lavender(0xFF7C4DFF),
     Indigo(0xFF4652C9),
-    Graphite(0xFF5D6774),
+    Graphite(0xFF5B6478),
     Custom(null),
 }
 

@@ -31,7 +31,7 @@ fun bundleColorScheme(context: Context, appearance: Appearance, dark: Boolean): 
     val base = when {
         seed == null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S ->
             if (dark) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
-        else -> schemeFromSeed(seed ?: Palette.Ocean.seed!!.toInt(), dark)
+        else -> schemeFromSeed(seed ?: Palette.Olive.seed!!.toInt(), dark)
     }
     val black = if (dark && appearance.pureBlack) base.pureBlack() else base
     return black.withElements(appearance.elements)

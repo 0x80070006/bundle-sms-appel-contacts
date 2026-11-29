@@ -13,18 +13,19 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+# Teintes de la charte Handle (0x80070006).
 # key, ARGB, used by Appearance's picker (same list in core/appearance/AppIcons.kt).
 COLORS = [
-    ("Black", "#FF000000"),
-    ("Blue", "#FF1A73E8"),
-    ("Green", "#FF188038"),
-    ("Orange", "#FFD2550A"),
-    ("Red", "#FFC5221F"),
-    ("Pink", "#FFC2185B"),
-    ("Purple", "#FF7B1FA2"),
-    ("Indigo", "#FF3949AB"),
-    ("Teal", "#FF00796B"),
-    ("Graphite", "#FF3C4043"),
+    ("Black", "#FF121620"),
+    ("Blue", "#FF3355FF"),
+    ("Green", "#FF0B8A5F"),
+    ("Orange", "#FFC2410C"),
+    ("Red", "#FFB91C1C"),
+    ("Pink", "#FFD6246E"),
+    ("Purple", "#FF7C4DFF"),
+    ("Indigo", "#FF4652C9"),
+    ("Teal", "#FF0E7490"),
+    ("Graphite", "#FF2A3243"),
 ]
 
 PERSON = "M12,12c2.21,0 4,-1.79 4,-4s-1.79,-4 -4,-4 -4,1.79 -4,4 1.79,4 4,4zM12,14c-2.67,0 -8,1.34 -8,4v2h16v-2c0,-2.66 -5.33,-4 -8,-4z"
